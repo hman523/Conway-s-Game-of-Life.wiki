@@ -1,3 +1,3 @@
-Welcome to the Conway's Game of Life wiki!
+# Welcome to the Conway's Game of Life wiki!
 This program was made by Stephen Hunter Barbella, known as Hman523.  This is an implementation of Conway's Game of Life made by John Horton Conway.  The simulation follows a few simple rules.  If an empty cell is next to exactly three living cells, it will become alive in the next generation.  If a live cell has two or three neighbors, it will survive into the next round. 
 This program is published under the GPL v.3.  
